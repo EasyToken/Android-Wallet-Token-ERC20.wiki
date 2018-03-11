@@ -11,6 +11,7 @@
 * Получаем общее количество выпущеных Токенов
 
 Если есть вопросы, отвечу в телеграм группе, по мере возможности
+
 [Телеграм Группа](https://t.me/joinchat/D62dXAwO6kkm8hjlJTR9VA)
 
 ## English:
@@ -24,4 +25,5 @@ The example includes the following functions:
 * Get supply Token
 
 If you have any questions, I will answer to the telegram group, to the extent possible
+
 [Telegram Group](https://t.me/joinchat/D62dXAwO6kkm8hjlJTR9VA)
