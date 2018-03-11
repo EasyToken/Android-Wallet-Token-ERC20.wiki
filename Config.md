@@ -16,5 +16,3 @@ config.java
     `}`
 
 `}`
-
-[Telegram Group](https://t.me/joinchat/D62dXAwO6kkm8hjlJTR9VA)
