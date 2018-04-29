@@ -9,6 +9,7 @@
 * Получаем символ Токена
 * Получаем адрес Контракта Токена
 * Получаем общее количество выпущеных Токенов
+* Отправка Токенов
 
 Если есть вопросы, отвечу в телеграм группе, по мере возможности
 
@@ -23,6 +24,7 @@ The example includes the following functions:
 * Get Symbol Token
 * Get contract Token address
 * Get supply Token
+* Sending Tokens
 
 If you have any questions, I will answer to the telegram group, to the extent possible
 
