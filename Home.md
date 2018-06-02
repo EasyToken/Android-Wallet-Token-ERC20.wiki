@@ -11,6 +11,8 @@
 * Получаем общее количество выпущеных Токенов
 * Отправка Токенов
 * Отправка Эфира
+* Генерация QR кода
+* Сканирование QR кода
 
 Если есть вопросы, отвечу в телеграм группе, по мере возможности
 
@@ -27,6 +29,8 @@ The example includes the following functions:
 * Get supply Token
 * Sending Tokens
 * Sending Ether
+* Generation QR code 
+* Scan QR code
 
 If you have any questions, I will answer to the telegram group, to the extent possible
 
