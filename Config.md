@@ -1,5 +1,7 @@
 config.java
 
+***
+
 `public class config {`
 
     `public static String addressethnode() {`
@@ -14,5 +16,6 @@ config.java
     `public static String passwordwallet() {`
         `return "";`
     `}`
-
 `}`
+
+
