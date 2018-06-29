@@ -13,6 +13,8 @@
 * Отправка Эфира
 * Генерация QR кода
 * Сканирование QR кода
+* Изменят GasLimit и GasPrice
+* Расчет вознаграждения для майнеров
 
 Если есть вопросы, отвечу в телеграм группе, по мере возможности
 
@@ -31,6 +33,8 @@ The example includes the following functions:
 * Sending Ether
 * Generation QR code 
 * Scan QR code
+* Custom GasLimit and GasPrice
+* Calculate fee for miners
 
 If you have any questions, I will answer to the telegram group, to the extent possible
 
