@@ -18,7 +18,7 @@
 
 Если есть вопросы, отвечу в телеграм группе, по мере возможности
 
-[Телеграм Группа](https://t.me/joinchat/D62dXAwO6kkm8hjlJTR9VA)
+[Телеграм Группа](https://t.me/EasyTokenGroup)
 
 ## English:
 The example includes the following functions:
@@ -38,4 +38,4 @@ The example includes the following functions:
 
 If you have any questions, I will answer to the telegram group, to the extent possible
 
-[Telegram Group](https://t.me/joinchat/D62dXAwO6kkm8hjlJTR9VA)
+[Telegram Group](https://t.me/EasyTokenGroup)
